@@ -3,7 +3,7 @@
 
 package:
   name: r-mixtools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9aa341d85e418d481105da267f92a3def4504f7c143583617770c5d6aa8c97c1
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
